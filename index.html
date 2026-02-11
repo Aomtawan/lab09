@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Timer App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Task Timer</h1>
+
+      <div class="input-group">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="เพิ่ม task ใหม่..."
+          autocomplete="off"
+        />
+
+        <button id="addBtn">เพิ่ม</button>
+      </div>
+
+      <div id="taskList" class="task-list">
+        <div class="empty-message">ยังไม่มี task😴</div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
